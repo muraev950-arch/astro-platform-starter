@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Private Office — Александр Литвин</title>
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#0e0f12;color:#e6e6e6}
+.container{max-width:900px;margin:auto;padding:60px 24px}
+h1{font-size:38px;font-weight:500}
+h2{margin-top:50px;font-weight:500}
+p{color:#a9a9ad;line-height:1.7}
+.card{background:#15161b;border:1px solid #1f2027;border-radius:14px;padding:28px;margin-top:20px}
+input,button{width:100%;padding:14px;border-radius:10px;border:1px solid #2a2b33;background:#0e0f12;color:#e6e6e6}
+button{background:#c9a24d;color:#0b0c10;margin-top:12px;cursor:pointer}
+small{color:#a9a9ad}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Private Office<br>Александр Литвин</h1>
+<p>Закрытый формат индивидуальной работы с жизненными и стратегическими решениями.</p>
+
+<h2>Запрос на доступ</h2>
+<div class="card">
+<form name="private-office" method="POST" data-netlify="true">
+<input type="hidden" name="form-name" value="private-office">
+<input type="text" name="name" placeholder="Ваше имя" required>
+<br><br>
+<input type="tel" name="phone" placeholder="Номер телефона" required>
+<button type="submit">Отправить запрос</button>
+</form>
+<small>Данные передаются конфиденциально и не используются в рассылках.</small>
+</div>
+</div>
+</body>
+</html>
